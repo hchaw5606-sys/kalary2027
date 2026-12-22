@@ -1,0 +1,6 @@
+{
+  "name": "Kurdish IPTV Player",
+  "description": "پەخشکەری تەواوی IPTV و میدیای ناوخۆیی بە زمانی کوردی سۆرانی، پشتگیری M3U، Xtream Codes، EPG، Multi-View، Android TV و DRM",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

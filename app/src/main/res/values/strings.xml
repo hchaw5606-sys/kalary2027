@@ -1,0 +1,367 @@
+<resources>
+    <string name="app_name">Kurdish IPTV Player</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">سەرەکی</string>
+    <string name="nav_channels">کەناڵەکان</string>
+    <string name="nav_epg">ڕێبەری بەرنامە</string>
+    <string name="nav_playlists">لیستەکان</string>
+    <string name="nav_more">زیاتر</string>
+
+    <!-- Home -->
+    <string name="home_subtitle">پەخشکەری زیرەک و خێرای IPTV و میدیای ناوخۆیی</string>
+    <string name="home_quick_actions">کرداری خێرا</string>
+    <string name="home_continue_watching">بەردەوامبە لە سەیرکردن</string>
+    <string name="home_favorites">دڵخوازەکان</string>
+    <string name="home_recent">دواترین سەیرکراوەکان</string>
+    <string name="home_stat_playlists">لیست</string>
+    <string name="home_stat_channels">کەناڵ</string>
+    <string name="home_stat_favorites">دڵخواز</string>
+    <string name="home_stat_epg">بەرنامەی EPG</string>
+    <string name="home_empty_title">هێشتا هیچ لیستێک زیاد نەکراوە</string>
+    <string name="home_empty_desc">بۆ دەستپێکردن، لیستی M3U/M3U8، فایلی ناوخۆیی، یان هەژماری Xtream Codes ی ڕێگەپێدراوی خۆت زیاد بکە.</string>
+    <string name="home_add_first_playlist">زیادکردنی یەکەم لیست</string>
+    <string name="home_open_local_media">کردنەوەی فایلی ناوخۆیی</string>
+    <string name="home_legal_notice">ئەم ئەپە بێبەرامبەرە و هیچ کەناڵێکی پارێزراو لەخۆ ناگرێت. تەنها سەرچاوە یاسایی و ڕێگەپێدراوەکانی خۆت زیاد بکە.</string>
+    <string name="home_qa_multiview">فرەشاشە</string>
+    <string name="home_qa_local">میدیا</string>
+    <string name="home_qa_history">مێژوو</string>
+    <string name="home_qa_tv">دۆخی TV</string>
+    <string name="home_qa_backup">پاشەکەوت</string>
+
+    <!-- Quick actions / More -->
+    <string name="action_multiview">فرەشاشە (Multi-View)</string>
+    <string name="action_local_media">میدیای ناوخۆیی</string>
+    <string name="action_favorites">دڵخوازەکان</string>
+    <string name="action_history">مێژووی سەیرکردن</string>
+    <string name="action_epg">ڕێبەری EPG</string>
+    <string name="action_tv_mode">دۆخی Android TV و هاوتا کردن</string>
+    <string name="action_backup">پاشەکەوت و گەڕاندنەوە</string>
+    <string name="action_settings">ڕێکخستنەکان</string>
+    <string name="action_sleep_timer">کاتژمێری خەو</string>
+    <string name="action_refresh">نوێکردنەوە</string>
+    <string name="action_add">زیادکردن</string>
+    <string name="action_save">پاشەکەوتکردن</string>
+    <string name="action_cancel">هەڵوەشاندنەوە</string>
+    <string name="action_delete">سڕینەوە</string>
+    <string name="action_edit">دەستکاری</string>
+    <string name="action_export">هەناردەکردن</string>
+    <string name="action_import">هاوردەکردن</string>
+    <string name="action_close">داخستن</string>
+    <string name="action_retry">دووبارە هەوڵدان</string>
+    <string name="action_confirm">پشتڕاستکردنەوە</string>
+    <string name="action_back">گەڕانەوە</string>
+
+    <!-- Playlists -->
+    <string name="playlists_title">بەڕێوەبردنی لیستەکان</string>
+    <string name="playlist_add_title">زیادکردنی سەرچاوەی نوێ</string>
+    <string name="playlist_type_m3u_url">لینکی M3U / M3U8</string>
+    <string name="playlist_type_m3u_file">فایلی ناوخۆیی M3U</string>
+    <string name="playlist_type_xtream">Xtream Codes API</string>
+    <string name="playlist_name_label">ناوی لیست</string>
+    <string name="playlist_url_label">لینکی لیست (URL)</string>
+    <string name="playlist_server_label">ئادرێسی سێرڤەر</string>
+    <string name="playlist_username_label">ناوی بەکارهێنەر</string>
+    <string name="playlist_password_label">وشەی نهێنی</string>
+    <string name="playlist_pick_file">هەڵبژاردنی فایلی M3U / M3U8</string>
+    <string name="playlist_selected_file">فایلی هەڵبژێردراو: %1$s</string>
+    <string name="playlist_last_sync">دوایین نوێکردنەوە: %1$s</string>
+    <string name="playlist_never_synced">هێشتا نوێ نەکراوەتەوە</string>
+    <string name="playlist_channel_count">%1$d کەناڵ</string>
+    <string name="playlist_enabled">چالاکە</string>
+    <string name="playlist_disabled">ناچالاکە</string>
+    <string name="playlist_delete_confirm">دڵنیایت لە سڕینەوەی ئەم لیستە و هەموو کەناڵەکانی؟</string>
+    <string name="playlist_status_loading">خەریکە کەناڵەکان هاوردە دەکرێن…</string>
+    <string name="playlist_status_success">%1$d کەناڵ بە سەرکەوتوویی هاوردە کران</string>
+    <string name="playlist_error_empty_name">تکایە ناوی لیست بنووسە</string>
+    <string name="playlist_error_invalid_url">لینکەکە دروست نییە. دەبێت بە http:// یان https:// دەست پێبکات</string>
+    <string name="playlist_error_missing_credentials">تکایە سێرڤەر، ناوی بەکارهێنەر و وشەی نهێنی بنووسە</string>
+    <string name="playlist_error_no_file">تکایە فایلێک هەڵبژێرە</string>
+    <string name="playlist_type_mac">MAC / Stalker Portal</string>
+    <string name="playlist_portal_url_label">لینکی پۆرتاڵ (Portal URL)</string>
+    <string name="playlist_mac_label">ناونیشانی MAC</string>
+    <string name="playlist_error_invalid_mac">ناونیشانی MAC دروست نییە (نموونە: 00:1A:79:12:34:56)</string>
+    <string name="playlist_mac_resolving">خەریکە لینکی پەخش لە پۆرتاڵی MAC دروست دەکرێت…</string>
+
+    <!-- Channels -->
+    <string name="channels_title">کەناڵ و ناوەڕۆک</string>
+    <string name="channels_search_hint">گەڕان بەدوای کەناڵ یان پۆل…</string>
+    <string name="channels_all_groups">هەمووی</string>
+    <string name="channels_tab_live">ڕاستەوخۆ</string>
+    <string name="channels_tab_vod">فیلم (VOD)</string>
+    <string name="channels_tab_series">زنجیرە</string>
+    <string name="channels_sort_order">ڕیزکردن</string>
+    <string name="channels_sort_default">بنەڕەتی</string>
+    <string name="channels_sort_name_asc">ناو (أ-ی / A-Z)</string>
+    <string name="channels_sort_name_desc">ناو (ی-أ / Z-A)</string>
+    <string name="channels_sort_recent">دواترین سەیرکراو</string>
+    <string name="channels_sort_custom">ڕیزکردنی تایبەت</string>
+    <string name="channels_manage_groups">بەڕێوەبردنی پۆلەکان</string>
+    <string name="channels_hidden_groups">پۆلە شاردراوەکان</string>
+    <string name="channels_empty">هیچ کەناڵێک نەدۆزرایەوە</string>
+    <string name="channels_details">زانیارییەکانی کەناڵ</string>
+    <string name="channels_add_favorite">زیادکردن بۆ دڵخوازەکان</string>
+    <string name="channels_remove_favorite">لابردن لە دڵخوازەکان</string>
+    <string name="channels_move_up">بردنە سەرەوە</string>
+    <string name="channels_move_down">بردنە خوارەوە</string>
+    <string name="channels_drm_protected">پارێزراو بە DRM</string>
+
+    <!-- Player -->
+    <string name="player_play">لێدان</string>
+    <string name="player_pause">وەستاندن</string>
+    <string name="player_previous">کەناڵی پێشوو</string>
+    <string name="player_next">کەناڵی دواتر</string>
+    <string name="player_seek_back">١٠ چرکە بگەڕێوە</string>
+    <string name="player_seek_forward">١٠ چرکە بڕۆ پێشەوە</string>
+    <string name="player_fullscreen">پڕشاشە</string>
+    <string name="player_rotate">سووڕانەوەی شاشە</string>
+    <string name="player_pip">وێنە لەناو وێنەدا (PiP)</string>
+    <string name="player_aspect_ratio">ڕێژەی شاشە</string>
+    <string name="player_aspect_fit">گونجاندن</string>
+    <string name="player_aspect_fill">پڕکردنەوە</string>
+    <string name="player_aspect_zoom">زووم</string>
+    <string name="player_tracks">دەنگ و ژێرنووس</string>
+    <string name="player_audio_tracks">ڕێڕەوی دەنگ</string>
+    <string name="player_subtitle_tracks">ژێرنووس</string>
+    <string name="player_external_subtitle">هەڵبژاردنی ژێرنووسی دەرەکی (.srt / .vtt)</string>
+    <string name="player_no_subtitle">بێ ژێرنووس</string>
+    <string name="player_speed">خێرایی لێدان</string>
+    <string name="player_channels_overlay">لیستی کەناڵەکان</string>
+    <string name="player_diagnostics">زانیارییەکانی پەخش و دیکۆدەر</string>
+    <string name="player_volume">دەنگ</string>
+    <string name="player_brightness">ڕووناکی</string>
+    <string name="player_keep_screen_on">شاشە بە کراوەیی بهێڵەوە</string>
+    <string name="player_reconnecting">خەریکە دووبارە پەیوەندی دەبەسترێتەوە…</string>
+    <string name="player_error_title">کێشە لە لێدانی پەخش</string>
+    <string name="player_error_drm">ئەم پەخشە پارێزراوە بە DRM و پێویستی بە مۆڵەتی ڕێگەپێدراو، سێرڤەری لایسێنس، یان ئاستی پاراستنی ئامێر هەیە.</string>
+    <string name="player_error_unsupported">ئەم فۆرماتە یان کۆدێکە لەسەر ئەم ئامێرە پشتگیری ناکرێت.</string>
+    <string name="player_error_network">پەیوەندی تۆڕ بەردەست نییە یان لینکەکە وەڵام ناداتەوە.</string>
+    <string name="player_sleep_remaining">کاتژمێری خەو: %1$s</string>
+    <string name="player_drm_config">ڕێکخستنی DRM ی ڕێگەپێدراو</string>
+    <string name="player_drm_scheme">جۆری DRM</string>
+    <string name="player_drm_license_url">لینکی مۆڵەت (License URL)</string>
+    <string name="player_drm_headers">سەرپەڕی HTTP (Key: Value)</string>
+    <string name="player_drm_notice">تەنها زانیارییەکانی مۆڵەتی یاسایی و ڕێگەپێدراو دابنێ. ئەم ئەپە هیچ DRM ێک ناشکێنێت و تێپەڕی ناکات.</string>
+
+    <!-- EPG -->
+    <string name="epg_title">ڕێبەری بەرنامەکان (EPG)</string>
+    <string name="epg_add_source">زیادکردنی XMLTV</string>
+    <string name="epg_url_label">لینکی XMLTV</string>
+    <string name="epg_pick_file">هەڵبژاردنی فایلی XMLTV</string>
+    <string name="epg_search_hint">گەڕان لە ناوی بەرنامەکان…</string>
+    <string name="epg_now_playing">ئێستا پەخش دەکرێت</string>
+    <string name="epg_up_next">دواتر</string>
+    <string name="epg_empty">هێشتا هیچ زانیارییەکی EPG هاوردە نەکراوە. لینکێکی XMLTV یان فایلی ناوخۆیی زیاد بکە.</string>
+    <string name="epg_no_programs">هیچ بەرنامەیەک بۆ ئەم کەناڵە نییە</string>
+    <string name="epg_status_success">%1$d بەرنامە هاوردە کران</string>
+
+    <!-- Favorites & History -->
+    <string name="favorites_title">کەناڵە دڵخوازەکان</string>
+    <string name="favorites_empty">هێشتا هیچ کەناڵێکت نەخستووەتە لیستی دڵخوازەکانەوە.</string>
+    <string name="history_title">مێژووی سەیرکردن</string>
+    <string name="history_empty">هێشتا هیچ کەناڵێکت سەیر نەکردووە.</string>
+    <string name="history_clear">پاککردنەوەی مێژوو</string>
+
+    <!-- Multi-View -->
+    <string name="multiview_title">فرەشاشە (Multi-View)</string>
+    <string name="multiview_layout">ژمارەی شاشەکان</string>
+    <string name="multiview_select_channel">هەڵبژاردنی کەناڵ</string>
+    <string name="multiview_audio_active">سەرچاوەی دەنگ</string>
+    <string name="multiview_device_limit">توانای ئامێرەکەت ڕێگە بە زۆرترین %1$d شاشەی هاوکات دەدات (RAM: %2$d MB).</string>
+    <string name="multiview_warning_low_mem">بۆ ڕێگریکردن لە خاوبوونەوە و داخستنی ئەپ، شاشەکان لە سنووری توانای ئامێر دانراون.</string>
+
+    <!-- Local Media -->
+    <string name="local_media_title">میدیای ناوخۆیی</string>
+    <string name="local_pick_file">هەڵبژاردنی ڤیدیۆ یان دەنگ</string>
+    <string name="local_pick_folder">هەڵبژاردنی بوخچە (Folder)</string>
+    <string name="local_empty">فایلێکی ڤیدیۆ یان دەنگ هەڵبژێرە، یان بوخچەیەک بکەرەوە بۆ لێدانی لە پەخشکەری ناوخۆیی.</string>
+    <string name="local_resume">بەردەوامبوون لە %1$s</string>
+    <string name="local_privacy_note">ئەپەکە API ی نوێی Android (SAF) بەکاردەهێنێت و هیچ مۆڵەتێکی بەرفراوانی بیرگە داوا ناکات.</string>
+
+    <!-- Android TV & Pairing -->
+    <string name="tv_title">Android TV و هاوتاکردن</string>
+    <string name="tv_mode_status">دۆخی Android TV</string>
+    <string name="tv_pairing_title">هاوتاکردنی سەلامەت لەگەڵ TV لە تۆڕی ناوخۆیی</string>
+    <string name="tv_pairing_desc">کۆدێکی کاتی ٦ ژمارەیی دروست بکە بۆ ناردنی لیستی دیاریکراو لە مۆبایلەوە بۆ تەلەفزیۆن بەبێ ئاشکراکردنی وشەی نهێنی لە لینک و لۆگدا.</string>
+    <string name="tv_generate_code">دروستکردنی کۆدی هاوتاکردن</string>
+    <string name="tv_receive_mode">وەرگرتنی لیست (لەسەر TV)</string>
+    <string name="tv_send_mode">ناردنی لیست (لەسەر مۆبایل)</string>
+    <string name="tv_pairing_code_label">کۆدی هاوتاکردن (بۆ ٥ خولەک کارایە)</string>
+    <string name="tv_unlink">لابردنی هاوتاکردن</string>
+
+    <!-- Sleep Timer -->
+    <string name="sleep_timer_title">کاتژمێری خەو</string>
+    <string name="sleep_timer_off">ناچالاکە</string>
+    <string name="sleep_timer_minutes">%1$d خولەک</string>
+    <string name="sleep_timer_custom">کاتی تایبەت (خولەک)</string>
+    <string name="sleep_timer_active">کاتژمێری خەو چالاکە — دوای %1$s پەخش دەوەستێت</string>
+
+    <!-- Backup & Restore -->
+    <string name="backup_title">پاشەکەوت و گەڕاندنەوە</string>
+    <string name="backup_export_desc">پاشەکەوتکردنی زانیاری لیستەکان، دڵخوازەکان، ڕیزکردن، پۆلە شاردراوەکان، ڕووکار، ڕێکخستنی EPG و مێژوو.</string>
+    <string name="backup_include_history">لەخۆگرتنی مێژووی سەیرکردن</string>
+    <string name="backup_encrypt_creds">کۆدکردنی نهێنییەکان بە وشەی نهێنی (AES-256)</string>
+    <string name="backup_password_hint">وشەی نهێنی بۆ پاراستنی پاشەکەوت</string>
+    <string name="backup_no_plaintext_note">وشەی نهێنی و سەرپەڕی لایسێنس هەرگیز بە دەقی ئاشکرا (Plain text) هەناردە ناکرێن.</string>
+    <string name="backup_export_btn">هەناردەکردنی پاشەکەوت (.kibak)</string>
+    <string name="backup_import_btn">گەڕاندنەوە لە پاشەکەوت</string>
+    <string name="backup_restore_confirm">ئایا دڵنیایت لە گەڕاندنەوەی ئەم پاشەکەوتە؟ داتاکانی ئێستا نوێ دەکرێنەوە.</string>
+    <string name="backup_success_export">پاشەکەوت بە سەرکەوتوویی هەناردە کرا</string>
+    <string name="backup_success_import">پاشەکەوت بە سەرکەوتوویی گەڕێندرایەوە</string>
+    <string name="backup_error_invalid">فایلی پاشەکەوت نادروستە یان وشەی نهێنی هەڵەیە</string>
+
+    <!-- Settings -->
+    <string name="settings_title">ڕێکخستنەکان</string>
+    <string name="settings_cat_general">گشتی و زمان</string>
+    <string name="settings_cat_appearance">ڕووکار و ڕەنگ</string>
+    <string name="settings_cat_player">پەخشکەر و دیکۆدەر</string>
+    <string name="settings_cat_streaming">پەخش و تۆڕ</string>
+    <string name="settings_cat_subtitles">دەنگ و ژێرنووس</string>
+    <string name="settings_cat_storage">بیرگە و کاش</string>
+    <string name="settings_cat_data">پاشەکەوت و گەڕاندنەوە</string>
+    <string name="settings_cat_about">دەربارەی ئەپ</string>
+
+    <string name="settings_language">زمان</string>
+    <string name="settings_lang_ku">کوردی سۆرانی (RTL)</string>
+    <string name="settings_lang_en">English (LTR)</string>
+    <string name="settings_theme_mode">شێوازی ڕووکار</string>
+    <string name="settings_theme_receiver">ڕووکاری ڕیسیڤەر (Satellite OSD)</string>
+    <string name="settings_theme_dark">تاریک</string>
+    <string name="settings_theme_amoled">AMOLED ڕەش</string>
+    <string name="settings_theme_light">ڕووناک</string>
+    <string name="settings_orientation">سووڕانەوەی شاشە</string>
+    <string name="settings_orientation_auto">خۆکار</string>
+    <string name="settings_orientation_portrait">ستوونی</string>
+    <string name="settings_orientation_landscape">ئاسۆیی</string>
+    <string name="settings_accent">ڕەنگی سەرەکی</string>
+    <string name="settings_accent_blue">شین</string>
+    <string name="settings_accent_purple">مۆر</string>
+    <string name="settings_accent_red">سوور</string>
+    <string name="settings_accent_green">سەوز</string>
+    <string name="settings_font">فۆنتی کوردی</string>
+    <string name="settings_font_amiri">نەسخی یونیکۆد (Amiri)</string>
+    <string name="settings_font_sans">Noto Sans Arabic</string>
+    <string name="settings_font_naskh">Noto Naskh Arabic</string>
+    <string name="settings_font_preview">نموونەی فۆنتی نەسخ: پەخشکەری زیرەک و خێرای IPTV — ١٢٣٤٥</string>
+    <string name="settings_hw_decoder">دیکۆدەری ڕەقەکاڵا (Hardware Decoder)</string>
+    <string name="settings_buffer_profile">شێوازی بەفر (Buffering)</string>
+    <string name="settings_buffer_low_ram">کەم (بۆ ئامێری ١GB RAM)</string>
+    <string name="settings_buffer_balanced">هاوسەنگ</string>
+    <string name="settings_buffer_high">بەرز (ئینتەرنێتی خاو)</string>
+    <string name="settings_auto_reconnect">دووبارە پەیوەستبوونەوەی خۆکار</string>
+    <string name="settings_keep_screen_on">شاشە بە کراوەیی بمێنێتەوە</string>
+    <string name="settings_subtitle_size">قەبارەی ژێرنووس</string>
+    <string name="settings_audio_delay">دواخستنی دەنگ (ms)</string>
+    <string name="settings_subtitle_delay">دواخستنی ژێرنووس (ms)</string>
+    <string name="settings_timeout">کاتی چاوەڕوانی تۆڕ (چرکە)</string>
+    <string name="settings_user_agent">User-Agent ی تایبەت</string>
+    <string name="settings_logo_cache">کاشی وێنەی کەناڵەکان (MB)</string>
+    <string name="settings_clear_cache">پاککردنەوەی کاشی وێنە</string>
+    <string name="settings_cache_cleared">کاشی وێنە پاک کرایەوە</string>
+    <string name="settings_low_ram_mode">دۆخی خێرا بۆ ئامێری کەم-بیرگە</string>
+    <string name="settings_auto_refresh">نوێکردنەوەی خۆکاری لیست (کاتژمێر)</string>
+    <string name="settings_about_desc">پەخشکەری سەربەخۆ و بێبەرامبەری IPTV و میدیای ناوخۆیی بە پشتگیری تەواوی زمانی کوردی سۆرانی.</string>
+    <string name="settings_about_free">بێبەرامبەر — بێ ئابوونە، بێ قوفڵکردنی تایبەتمەندی</string>
+    <string name="settings_version">وەشانی %1$s</string>
+    <string name="settings_device_drm">توانای DRM ی ئامێر</string>
+
+    <!-- Real Network & Receiver Info -->
+    <string name="network_info_title">زانیاری ڕاستەقینەی تۆڕ</string>
+    <string name="network_transport_wifi">Wi-Fi</string>
+    <string name="network_transport_ethernet">Ethernet</string>
+    <string name="network_transport_cellular">مۆبایل داتا</string>
+    <string name="network_transport_vpn">VPN</string>
+    <string name="network_transport_offline">بێ پەیوەندی</string>
+    <string name="network_status_validated">ئینتەرنێت کارایە</string>
+    <string name="network_status_connected">پەیوەستە (پشکنین نەکراوە)</string>
+    <string name="network_status_offline">هێڵ نییە</string>
+    <string name="network_download_speed">داگرتن</string>
+    <string name="network_upload_speed">بارکردن</string>
+    <string name="network_wifi_rssi">ئاماژەی Wi-Fi</string>
+    <string name="network_link_speed">توانای بەستەر</string>
+    <string name="network_latency">Latency / Ping</string>
+    <string name="network_latency_test_btn">پشکنینی Latency</string>
+    <string name="network_latency_testing">خەریکە دەپشکنرێت…</string>
+    <string name="network_latency_note">تەنها بە داواکاری تۆ پشکنین دەکرێت (TCP connect).</string>
+    <string name="network_unavailable">بەردەست نییە</string>
+    <string name="network_graph_title">چاودێری زیندووی خێرایی (TrafficStats)</string>
+    <string name="receiver_now_epg">ئێستا:</string>
+    <string name="receiver_next_epg">دواتر:</string>
+    <string name="receiver_no_epg">زانیاری بەرنامە بەردەست نییە</string>
+    <string name="receiver_zap_hint">◀ / ▶ گۆڕینی کەناڵ</string>
+    <string name="receiver_preview">پێشبینی</string>
+    <string name="receiver_dropped_frames">فرەیمی لەدەستچوو</string>
+    <string name="receiver_fps">FPS</string>
+    <string name="receiver_buffer">بەفر</string>
+    <string name="receiver_decoder">دیکۆدەر</string>
+    <string name="receiver_bitrate">خێرایی بت</string>
+    <string name="receiver_stream_unavailable">پەخش چالاک نییە</string>
+    <string name="receiver_play_now">لێدان</string>
+    <string name="receiver_fast_mode">دۆخی خێرا</string>
+    <string name="receiver_channel_list">لیستی کەناڵەکان</string>
+    <string name="receiver_live_tv">تیڤی</string>
+    <string name="receiver_movies">فیلم</string>
+    <string name="receiver_series">زنجیرە</string>
+    <string name="receiver_menu">مینیو</string>
+    <string name="receiver_info">زانیاری</string>
+    <string name="receiver_fullscreen">پڕشاشە</string>
+    <string name="receiver_no_channel_selected">کەناڵێک هەڵبژێرە بۆ دەستپێکردنی پەخشی ڕاستەوخۆ</string>
+    <string name="receiver_channel_info_title">زانیاری کەناڵ و تۆڕ</string>
+    <string name="receiver_buffer_low">کەم</string>
+    <string name="receiver_buffer_balanced">هاوسەنگ</string>
+    <string name="receiver_buffer_high">بەرز</string>
+    <string name="receiver_connecting">خەریکە پەخش دەکرێتەوە…</string>
+    <string name="receiver_network_connected_short">پەیوەستە</string>
+    <string name="receiver_network_offline_short">بێ هێڵ</string>
+    <string name="receiver_group_prev">پۆلی پێشوو</string>
+    <string name="receiver_group_next">پۆلی دواتر</string>
+
+    <!-- Remote Control Legend -->
+    <string name="remote_exit">دەرچوون</string>
+    <string name="remote_search">گەڕان</string>
+    <string name="remote_playlists">لیستەکان</string>
+    <string name="remote_settings">ڕێکخستنەکان</string>
+    <string name="remote_menu">مینیو</string>
+    <string name="remote_info">زانیاری</string>
+
+    <!-- Diagnostics & Extra Localization -->
+    <string name="diag_format">فۆرمات</string>
+    <string name="diag_video">ڤیدیۆ</string>
+    <string name="diag_audio">دەنگ</string>
+    <string name="diag_status_play">پەخش</string>
+    <string name="diag_status_buffer">بەفر</string>
+    <string name="diag_status_pause">وەستاوە</string>
+    <string name="diag_status_drop">لەدەستچوو</string>
+    <string name="player_hud_brightness">ڕووناکی %1$d%%</string>
+    <string name="player_hud_volume">دەنگ %1$d%%</string>
+    <string name="settings_ram_info">بیرگە (RAM): %1$d MB • زۆرترین فرەشاشە: %2$d</string>
+    <string name="settings_yes">بەڵێ</string>
+    <string name="settings_no">نەخێر</string>
+    <string name="tv_mode_active_desc">Android TV / Leanback چالاکە</string>
+    <string name="tv_mode_mobile_desc">مۆبایل / تابڵێت (پشتگیری کۆنترۆڵی TV)</string>
+    <string name="tv_ip_hint">ناونیشانی IP ی تەلەفزیۆن (نموونە: 192.168.1.25)</string>
+    <string name="tv_code_hint">کۆدی ٦ ژمارەیی</string>
+    <string name="playlist_tab_file">فایل</string>
+    <string name="feedback_drm_saved">ڕێکخستنی DRM پاشەکەوت کرا</string>
+    <string name="feedback_mac_resolving">خەریکە پەیوەندی بە پۆرتاڵی MAC دەبەسترێت…</string>
+    <string name="feedback_mac_error">ناتوانرێت لینکی MAC دروست بکرێت</string>
+    <string name="feedback_channels_imported">%1$d کەناڵ هاوردە کران</string>
+    <string name="feedback_channels_refreshed">%1$d کەناڵ نوێ کرانەوە</string>
+    <string name="feedback_import_failed">هاوردەکردن سەرکەوتوو نەبوو</string>
+    <string name="feedback_refresh_failed">نوێکردنەوە سەرکەوتوو نەبوو</string>
+    <string name="feedback_restore_failed">گەڕاندنەوەی پاشەکەوت سەرکەوتوو نەبوو</string>
+    <string name="feedback_pairing_done">گواستنەوەی هاوتاکردن تەواو بوو</string>
+    <string name="feedback_pairing_timeout">کاتی هاوتاکردن بەسەر چوو</string>
+    <string name="feedback_pairing_sent">بە سەلامەتی نێردرا</string>
+    <string name="feedback_connection_failed">پەیوەندی سەرکەوتوو نەبوو</string>
+    <string name="feedback_epg_imported">%1$d بەرنامە هاوردە کران</string>
+    <string name="feedback_epg_error">هەڵە لە هاوردەکردنی EPG</string>
+
+    <!-- Accessibility -->
+    <string name="cd_channel_logo">لۆگۆی کەناڵ</string>
+    <string name="cd_favorite">دڵخواز</string>
+    <string name="cd_back">گەڕانەوە</string>
+    <string name="cd_play_pause">لێدان یان وەستاندن</string>
+    <string name="cd_more_options">هەڵبژاردنی زیاتر</string>
+    <string name="cd_hero_banner">وێنەی سەرەکی ئەپ</string>
+</resources>

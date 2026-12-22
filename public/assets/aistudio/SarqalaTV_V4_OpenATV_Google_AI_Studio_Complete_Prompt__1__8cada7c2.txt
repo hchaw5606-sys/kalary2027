@@ -1,0 +1,341 @@
+SARQALATV V4.0 — COMPLETE OPENATV / ENIGMA2 IPTV REDESIGN
+LIGHTWEIGHT ANDROID TV + MOBILE EDITION
+
+You are a senior Android developer, IPTV engineer and professional satellite-receiver interface designer.
+
+MISSION
+Transform the existing SarqalaTV application into a professional IPTV application inspired by real OpenATV / Enigma2 receivers. This is a complete functional redesign, not a mockup. Preserve all existing IPTV functionality and integrate the new interface into the existing project.
+
+==================================================
+1. OPENATV / ENIGMA2 DESIGN
+==================================================
+
+Use the practical visual language of real OpenATV and Enigma2 receivers:
+- Dark charcoal and black backgrounds.
+- Classic blue selection highlights.
+- Clean channel rows and thin separators.
+- Compact, readable information panels.
+- Channel logos and EPG information.
+- Clear status bars and receiver-style menus.
+- restrained transitions and subtle focus effects.
+
+Do not create a generic futuristic AI dashboard. Avoid decorative 3D satellite dishes, excessive neon, heavy visual effects, unnecessary gradients, and cartoon graphics. Prioritize usability and the look of a real receiver.
+
+==================================================
+2. REDESIGN THE COMPLETE APPLICATION
+==================================================
+
+Redesign all existing screens consistently:
+- Home screen.
+- Live TV and channel categories.
+- Channel list and channel details.
+- Fullscreen player and playback information bar.
+- EPG / TV guide.
+- Movies and series.
+- Favorites and recently watched.
+- Search.
+- Playlist management.
+- Network information.
+- Player and general settings.
+- Loading, error, dialog, popup and notification screens.
+
+Do not leave old visual elements unless required for functionality.
+
+==================================================
+3. LIVE TV — RECEIVER-STYLE LAYOUT
+==================================================
+
+Use a practical OpenATV-inspired layout, adapted to the available screen size:
+LEFT: channel categories and favorites.
+CENTER: channel number, logo, name, verified HD/FHD/4K label and selected-channel highlight.
+RIGHT: live preview when supported, current program, next program and EPG progress.
+BOTTOM INFORMATION BAR: channel logo and name, current program, playback state, actual resolution, codecs, streaming bitrate and internet status.
+
+On small screens, automatically change the layout to a compact single-column or tabbed layout. Never force a three-column layout onto a small phone screen.
+
+==================================================
+4. REAL INTERNET MONITORING — NO FAKE VALUES
+==================================================
+
+SarqalaTV is an internet IPTV application. Clearly distinguish internet measurements from DVB satellite tuner measurements.
+
+Display only real available information:
+- Active network type: Wi-Fi, Ethernet or mobile data.
+- Internet connectivity status.
+- Wi-Fi signal strength when Android makes it available.
+- Download and upload throughput, measured appropriately.
+- Actual stream bitrate when exposed by the player.
+- Network latency when measured against a valid endpoint.
+- Buffer health and buffering state from the player.
+- Packet loss only when it can genuinely be measured.
+
+Use Android ConnectivityManager and NetworkCapabilities, and supported Wi-Fi APIs with the required permissions and platform restrictions. Use actual player analytics for stream information.
+
+Do not confuse Wi-Fi signal strength, internet throughput and IPTV stream bitrate. Do not invent percentages, speeds, ping, signal quality, satellite frequency, orbital position, transponder or LNB data. If a value is unavailable, show a correct Kurdish unavailable status.
+
+Do not run aggressive speed tests in the background. Any full speed test must use a legitimate endpoint, be user-initiated, and explain data usage.
+
+==================================================
+5. LIVE DYNAMIC MONITORING
+==================================================
+
+While a channel is playing, update indicators from real measurements:
+- Network activity.
+- Download and upload throughput.
+- Stream bitrate.
+- Buffering and playback state.
+- Connection status.
+- Measured latency.
+
+Graphs must use a short rolling history of actual samples. Signal bars and animations must reflect real values, not decorative loops. Use efficient sampling intervals and stop monitoring when it is not needed.
+
+==================================================
+6. CHANNEL INFORMATION AND PLAYER
+==================================================
+
+When a channel opens, obtain available data from the actual player and stream:
+- Channel name, number and logo.
+- Playback state.
+- Actual video resolution and frame rate.
+- Video and audio codecs.
+- Video/audio bitrate when available.
+- Stream format when available.
+- Playback time.
+- Buffer health.
+- Dropped frames and player errors when exposed by the player.
+
+If the existing app uses Android Media3 / ExoPlayer, use its supported playback analytics, format information, bandwidth estimates and playback state. Otherwise use the existing player's supported APIs. Never show stale information from the previous channel.
+
+Redesign player controls:
+- Play/pause.
+- Fullscreen.
+- Volume.
+- Audio track selection.
+- Subtitle selection.
+- Channel information.
+- Previous/next channel.
+- Playback progress where relevant.
+- Buffering and error indicators.
+
+Preserve existing playback behavior and avoid restarting playback when opening an information overlay.
+
+==================================================
+7. LEFT / RIGHT REMOTE BUTTON CHANNEL ZAPPING
+==================================================
+
+In the live viewing context:
+- LEFT switches to the previous channel.
+- RIGHT switches to the next channel.
+
+Update channel number, name, logo, playback, EPG and stream statistics using the real selected channel. Respect the existing channel order and category. Handle first/last channel behavior safely and prevent accidental repeated changes from key-repeat events.
+
+When a channel list, settings page, search screen or other menu is open, LEFT and RIGHT must retain normal menu navigation. Do not hijack directional keys outside the live viewing context.
+
+==================================================
+8. EPG / PROGRAM GUIDE
+==================================================
+
+Create a receiver-style EPG showing:
+- Channel names.
+- Current and upcoming programs.
+- Program descriptions.
+- Start and end times.
+- Current-program progress.
+
+Use the existing real EPG source. Refresh information after channel changes. If EPG data is unavailable, show a clear Kurdish message rather than invented schedules.
+
+==================================================
+9. AUTOMATIC MOBILE ROTATION
+==================================================
+
+On mobile devices, support sensor-based automatic rotation:
+- Portrait.
+- Landscape left.
+- Landscape right.
+
+Do not force one orientation. Adapt layouts to the current orientation and preserve the selected channel, playback state, navigation state and user preferences. Handle Android configuration changes correctly and avoid unnecessary player restarts.
+
+For Android TV, use a suitable landscape interface and full remote-control support.
+
+==================================================
+10. COMPLETE KURDISH SORANI LOCALIZATION
+==================================================
+
+All application interface text must be correct Kurdish Sorani:
+- Menus, buttons, categories, settings, notifications, errors, player controls, network information, EPG labels, dialogs and loading messages.
+
+Use UTF-8 Unicode and correct RTL layout and Arabic-script shaping. Use correct Kurdish spelling. Preserve existing correct Kurdish strings from the application instead of replacing them with newly generated translations. Do not invent translations if an approved correct string already exists.
+
+Channel names, official brand names, content titles and technical codec identifiers may remain in their original form when appropriate.
+
+==================================================
+11. FONT
+==================================================
+
+Use Noto Naskh Arabic as the primary font if it is already included and renders Kurdish correctly. Otherwise bundle a suitable Noto Naskh Arabic font asset locally. Ensure correct Unicode, RTL, shaping, readable sizes and consistent weights. Do not rely on downloading fonts at runtime.
+
+==================================================
+12. VERY LIGHTWEIGHT AND LOW-END ANDROID TV SUPPORT
+==================================================
+
+CRITICAL: The application must run smoothly on low-end Android TV devices with limited RAM, older CPUs/GPUs and modest storage.
+
+Automatically adapt the interface to the device's capabilities and current system conditions.
+
+Requirements:
+- Detect screen size, density, resolution and available resources using supported Android APIs.
+- Use responsive layouts for different TV resolutions and aspect ratios.
+- Automatically use a simplified low-resource presentation on weaker devices.
+- Reduce or disable nonessential animations, blur, transparency, shadows, parallax and expensive visual effects on low-end devices.
+- Prefer simple solid backgrounds and lightweight vector or appropriately sized raster assets.
+- Load images lazily and use thumbnail sizes appropriate to the displayed view.
+- Cache images efficiently with strict memory limits.
+- Avoid loading large posters or backgrounds unnecessarily.
+- Avoid excessive recomposition, layout passes, polling and background work.
+- Keep network monitoring efficient and pause unnecessary monitoring when the player or screen is inactive.
+- Avoid memory leaks and release resources correctly.
+- Use efficient lists with recycling/lazy loading for channels, movies and EPG.
+- Keep video playback priority higher than decorative UI work.
+- Do not add large libraries or dependencies without a clear need.
+- Respect Android's memory and power constraints.
+- Adapt automatically without requiring the user to configure a performance mode.
+
+Do not reduce essential text readability, remote focus visibility, playback controls or core functionality when simplifying the UI.
+
+If supported, use device capability/performance signals and runtime resource conditions rather than relying only on model-name lists. Provide graceful fallback behavior when a capability cannot be detected.
+
+==================================================
+13. ANDROID TV REMOTE SUPPORT
+==================================================
+
+Support:
+- UP, DOWN, LEFT, RIGHT.
+- OK / ENTER.
+- BACK.
+- MENU where available.
+- Color buttons only when supported by the remote/device.
+
+Provide clear focus states, logical focus order, focus restoration and smooth but lightweight focus feedback. The complete app must be usable without a touchscreen or mouse.
+
+==================================================
+14. SETTINGS
+==================================================
+
+Create a professional receiver-inspired settings area for:
+- General settings.
+- Language.
+- Font.
+- Screen orientation.
+- Player.
+- Audio.
+- Subtitles.
+- Network information.
+- Playback information.
+- Application information.
+
+All interface labels must be Kurdish Sorani.
+
+==================================================
+15. PRESERVE THE EXISTING PROJECT
+==================================================
+
+Before changing code, inspect the entire existing project and understand:
+- Architecture and navigation.
+- IPTV player and playback engine.
+- Playlist management and formats.
+- APIs and authentication.
+- Channel and EPG data sources.
+- Existing settings and permissions.
+- Network handling.
+
+Preserve all existing working functionality. Do not replace real data with demo data. Do not break playlists, authentication, APIs, playback, EPG or navigation. Do not unnecessarily rewrite the application or introduce incompatible dependencies.
+
+Integrate the new UI into the existing architecture and reuse existing components where appropriate.
+
+==================================================
+16. TESTING AND FINAL DELIVERY
+==================================================
+
+Test:
+1. Every screen and navigation path.
+2. Channel playback and switching.
+3. LEFT/RIGHT channel zapping in live viewing.
+4. Normal directional navigation in menus.
+5. EPG updates.
+6. Actual internet and stream measurements.
+7. Network loss and recovery.
+8. Portrait and both landscape orientations.
+9. Kurdish Unicode and RTL rendering.
+10. Android TV remote navigation.
+11. Performance on low-end Android TV hardware.
+12. Memory use and playback stability.
+13. Existing IPTV features.
+14. Debug and release builds.
+
+Fix compilation errors and runtime issues before reporting completion.
+
+FINAL RESULT:
+Deliver a complete, lightweight, professional Kurdish IPTV application inspired by real OpenATV / Enigma2 receivers. It must automatically adapt to low-end Android TV hardware, preserve all existing IPTV features, support automatic mobile rotation, use real network/player measurements, and provide correct Kurdish Sorani UI text.
+
+Do not stop at a mockup or design proposal. Implement the working changes in the existing Android project. Provide the updated Android Studio project and installable APK after successful build and testing.
+
+
+==================================================
+17. GOOGLE AI STUDIO — PROJECT PRESERVATION AND SAFE WORKFLOW
+==================================================
+
+This project is being edited inside Google AI Studio. Work directly with the existing SarqalaTV V4.0 project and the source files that are actually available in the workspace.
+
+CRITICAL: Do not assume that Google AI Studio automatically has access to a complete native Android Studio project, Android SDK, Gradle build environment, or APK signing tools. First identify the actual project type, framework, files, and build capabilities available in this workspace. Do not claim to have built or tested an Android APK unless the required build was actually run successfully.
+
+BEFORE MAKING CHANGES:
+1. Inspect all accessible project files, folders, source code, components, styles, assets, configuration files, dependencies, routes, and existing application logic.
+2. Identify the actual framework and architecture used by the current SarqalaTV project.
+3. Map all existing screens, user flows, data sources, API integrations, IPTV playlist handling, authentication, player integration, EPG logic, settings, and persistent data.
+4. Identify which parts are functional, incomplete, or broken. Do not guess when source evidence is unavailable.
+5. Create a concise implementation plan that lists the files and components likely to change, the features that must remain untouched, and any technical limitations.
+6. If version control or a backup/export facility is available, create a safe checkpoint before major edits. Never overwrite the only copy of the original project.
+7. If a critical file, credential, API contract, player dependency, or data source is missing, ask for the required information instead of inventing a replacement.
+
+IMPLEMENTATION RULES:
+1. Modify the existing project in place. Do not create a separate demo app, mockup, sample project, or replacement interface disconnected from the real application.
+2. Do not rebuild the application from scratch.
+3. Preserve the original architecture, framework, routes, components, APIs, authentication, IPTV playlists, data models, player engine, EPG, favorites, search, settings, and user data.
+4. Preserve existing working functions, event handlers, navigation paths, and integrations. Do not rename or delete them unless a verified technical reason makes it necessary.
+5. Reuse existing components and dependencies where practical. Do not introduce large or incompatible dependencies without demonstrating why they are necessary.
+6. Implement the redesign in small, reviewable stages. After each stage, check for regressions before continuing.
+7. Do not replace real channel, playlist, account, EPG, or server data with sample or hard-coded demo data.
+8. Do not fabricate network measurements, playback metadata, test results, or feature completion claims.
+9. Keep all existing secrets, tokens, credentials, and private configuration protected. Never expose them in visible UI, source examples, logs, or generated reports.
+10. If a requested feature cannot be implemented with the current framework, APIs, device permissions, or available environment, explain the limitation and provide the safest compatible alternative. Do not silently omit it or pretend it works.
+
+RECOMMENDED EXECUTION ORDER:
+A. Inspect and map the complete accessible project.
+B. Report the actual framework, project structure, existing features, and build/test capabilities.
+C. Identify risks and create a backup/checkpoint if supported.
+D. Prepare a file-by-file implementation plan.
+E. Fix verified critical functional issues without disturbing working features.
+F. Integrate the OpenATV / Enigma2-inspired design into the existing screens and components.
+G. Implement Sorani Kurdish RTL, typography, responsive layouts, real player/network information, remote navigation, and device-performance adaptation using APIs actually supported by the project.
+H. Run the available type checks, lint checks, tests, and builds after each major stage.
+I. Review all changes against the original project to verify that existing functionality and data flows remain intact.
+J. Report exactly what changed, what was tested, what passed or failed, and what remains unsupported.
+
+TESTING AND HONEST REPORTING:
+- Run only commands and checks supported by the actual environment.
+- Test all accessible screens, routes, buttons, dialogs, forms, navigation, scrolling, and responsive layouts.
+- Test IPTV playback and channel switching only with authorized streams and available player integrations.
+- Verify that real EPG and playlist data continue to load from their original sources.
+- Verify Sorani Unicode, RTL direction, Arabic-script shaping, and font rendering.
+- Test keyboard/D-pad behavior if the current framework and environment support it.
+- Test mobile orientation behavior on an actual supported device or emulator when available.
+- Check low-resource behavior, image loading, memory use, and unnecessary background work where measurement tools are available.
+- Never report a test as passed unless it was actually executed and passed.
+- Clearly distinguish implemented, built, tested, partially tested, and unverified features.
+- If APK generation is not supported inside the current Google AI Studio workspace, explain that the project must be exported and built in a compatible Android build environment. Do not invent an APK download link or claim an APK exists.
+
+FINAL DELIVERY:
+Preserve the original SarqalaTV V4.0 project and provide the complete updated source files or project export supported by the workspace. Provide an installable APK only if it has genuinely been built and verified. Include a concise change report, actual test/build results, and any remaining limitations.
+
+FIRST RESPONSE REQUIRED:
+Before editing, begin by analyzing the actual project files available in Google AI Studio. Present the project findings and implementation plan. Do not start by generating a fresh application or replacing the current project.
